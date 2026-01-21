@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE aplicacion SYSTEM "dtds/aplicacion.dtd">
+
+<aplicacion nombre="campusqueue">
+
+    <modulo-defecto>
+        <controlador nombre="Typical"/>
+    </modulo-defecto>
+
+    <modulo nombre="Usuario">
+        <modelo nombre="Usuario"/>
+        <controlador nombre="Typical"/>
+    </modulo>
+
+    <modulo nombre="Servicio">
+        <modelo nombre="Servicio"/>
+        <controlador nombre="Typical"/>
+    </modulo>
+
+    <modulo nombre="Cola">
+        <modelo nombre="Cola"/>
+        <controlador nombre="Typical"/>
+    </modulo>
+
+    <modulo nombre="PuntoAtencion">
+        <modelo nombre="PuntoAtencion"/>
+        <controlador nombre="Typical"/>
+    </modulo>
+
+    <modulo nombre="Notificacion">
+        <modelo nombre="Notificacion"/>
+        <controlador nombre="Typical"/>
+    </modulo>
+
+    <modulo nombre="Turno">
+        <modelo nombre="Turno"/>
+        <controlador nombre="Turno"/>
+    </modulo>
+
+</aplicacion>
+
+

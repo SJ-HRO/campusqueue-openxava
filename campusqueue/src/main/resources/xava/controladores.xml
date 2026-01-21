@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE controladores SYSTEM "dtds/controladores.dtd">
+
+<controladores>
+
+    <controlador nombre="Turno">
+        <hereda-de controlador="Typical"/>
+
+        <accion nombre="CallNextTurn" clase="com.udla.campusqueue.actions.CallNextTurnAction"/>
+        <accion nombre="MarkAttended" clase="com.udla.campusqueue.actions.MarkAttendedAction"/>
+        <accion nombre="CancelTurn" clase="com.udla.campusqueue.actions.CancelTurnAction"/>
+    </controlador>
+
+</controladores>

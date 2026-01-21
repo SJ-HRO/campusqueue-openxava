@@ -1,0 +1,11 @@
+#Usuario_module,
+#Servicio_module,
+#Cola_module,
+#Turno_module,
+#Notificacion_module,
+#PuntoAtencion_module {
+  display: none !important;
+}
+
+#Usuario_module:parent,
+#Servicio_module:parent { display:none }
